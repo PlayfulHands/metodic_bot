@@ -1,0 +1,7 @@
+vk_api>=11.10
+gigachat>=0.2
+pydantic-settings>=2.0
+python-dotenv>=1.0
+requests>=2.31
+python-docx>=1.1
+pypdf>=4.0
